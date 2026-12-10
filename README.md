@@ -120,7 +120,7 @@ The prototype has four views:
 These parts are working code:
 
 - **Rules engine ([`engine.js`](engine.js)):** deterministic route planning over the case fields (held amount, report time, payment date), deadlines, and the Tamil/English drafts. Every rule value has a source and a status (official, reported, or our policy), shown in the **Rules & sources** view.
-- **Tests ([`tests/engine.test.js`](tests/engine.test.js)):** 35 named cases on routes, deadlines, compensation, the hold rules, pro-rata splits, mule clusters, the receipt parser and the drafts, run on every push. Run them with `node --test tests/engine.test.js tests/random.test.js`.
+- **Tests ([`tests/engine.test.js`](tests/engine.test.js)):** 35 named cases on routes, deadlines, compensation, the hold rules, pro-rata splits, mule clusters, the receipt parser and the drafts, run on every push. Run them with `npm test` (same as `node --test tests/engine.test.js tests/random.test.js`).
 - **OCR:** Tesseract in the browser, on real screenshots.
 - **Deadline calculations:** working-day arithmetic.
 - **Pro-rata lien reconciliation:** rounding is exact to the rupee.
