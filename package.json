@@ -1,0 +1,13 @@
+{
+  "name": "golden-hour",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Golden Hour: a rules engine and in-browser demo that turns a UPI fraud receipt into the right complaint routes, deadlines and drafts.",
+  "scripts": {
+    "test": "node --test tests/engine.test.js tests/random.test.js",
+    "bench:ocr": "node tools/ocr-bench.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
